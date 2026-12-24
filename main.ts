@@ -9,3 +9,5 @@ data.sort((a, b) => {
   return (a[1] || '').localeCompare(b[1] || '');
 });
 console.log(data.map(row => row.join('\t')).join('\n'));
+
+// Optimized for byte golf - shorter variable names
